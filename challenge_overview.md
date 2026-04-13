@@ -10,6 +10,8 @@
 |-----------|----------------|
 | 📝 Registration opens | 15 April |
 | 📦 Training dataset release | 11 May |
+| 🔧 Debug phase 1 opens | 11 May |
+| 🔧 Debug phase 1 closes | 14 June |
 | 🧪 Test phase 1 opens | 15 June |
 | 🧪 Test phase 1 closes | 29 June |
 | 🧪 Test phase 2 opens | 30 June |
