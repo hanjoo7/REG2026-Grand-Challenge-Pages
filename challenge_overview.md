@@ -20,7 +20,7 @@
 
 **📎 Additional deadlines** (workshop, proceedings, camera-ready) — **TBD** on the official challenge pages.
 
-The **Top-3** ranked teams will be officially announced during the **MICCAI 2026** conference event (**8 October 2026**). **Certificates of Merit** will be awarded to the top three performing teams. Additional monetary awards — pending confirmation from societies, industrial partners, and MICCAI SIGs.
+The **Top-3** ranked teams will be officially announced during the **MICCAI 2026** conference event (**8 October 2026**). **Certificates of Merit** will be awarded to the top five performing teams. Additional monetary awards — pending confirmation from societies, industrial partners, and MICCAI SIGs.
 
 ---
 
