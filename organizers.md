@@ -54,7 +54,7 @@
   </tr>
   <tr>
     <td align="center" valign="top" width="33%">
-      <img height="150" src="headshots/Fabian_Gülhan.jpg" alt="Fabian Gülhan"><br>
+      <img height="150" src="headshots/Fabian_Guelhan.jpg" alt="Fabian Gülhan"><br>
       <b>Fabian Gülhan</b><br>
       <a href="https://www.tum.de" target="_blank" rel="noopener noreferrer">Technical University of Munich, Germany</a><br>
     </td>
@@ -166,7 +166,7 @@
       <a href="https://www.tum.de" target="_blank" rel="noopener noreferrer">Technical University of Munich, Germany</a><br>
     </td>
     <td align="center" valign="top" width="33%">
-      <img height="150" src="headshots/Peter_Schüffler.jpg" alt="Peter Schüffler"><br>
+      <img height="150" src="headshots/Peter_Schueffler.jpg" alt="Peter Schüffler"><br>
       <b>Peter Schüffler</b><br>
       <a href="https://www.tum.de" target="_blank" rel="noopener noreferrer">Technical University of Munich, Germany</a><br>
     </td>
