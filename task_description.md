@@ -2,7 +2,7 @@
 
 *Phrases marked ⟨PENDING_TECH_METRIC:…⟩ await Technical/Metric team approval.*
 
-Participants receive **Hematoxylin and eosin (H&E) stained pathology whole slide images (WSIs)** in the standardized challenge format (see the data release for resolution, file type, and cohort details). For each slide, they build models that generate:
+Participants receive **Hematoxylin and eosin (H&E) stained pathology whole slide images (WSIs)** (see the data release for resolution, file type, and cohort details). For each slide, they build models that generate:
 
 - **Pathology report** — automatically generated, structured like real practice and aligned with expert references where provided.
 - **Reasoning** — ⟨PENDING_TECH_METRIC: pathologist-style explicit diagnostic reasoning (e.g. structured chain-of-thought); format and schema per evaluation package⟩.
