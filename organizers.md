@@ -188,7 +188,7 @@
 
 ## Sponsorship [TO BE FINALIZED]
 
-The challenge has received support from **Korea University**, from **Korean government R&D** programs, and from **Korea University Hospital** R&D funding. We are grateful for these contributions toward organizing the benchmark and serving the community.
+The challenge has received support from **Korea University**, from **Korean government R&D** programs, and from **Korea University Medical Colledge** and **Korea University Anam Hospital** R&D funding. We are grateful for these contributions toward organizing the benchmark and serving the community.
 
 ---
 
