@@ -27,7 +27,7 @@
     <td align="center" valign="top" width="33%">
       <img height="150" src="headshots/Female.jpg" alt="Ayako Ura"><br>
       <b>Ayako Ura</b><br>
-      <a href="https://www.juntendo.ac.jp/english/" target="_blank" rel="noopener noreferrer">Juntendo University, Japan</a><br>
+      <a href="https://en.juntendo.ac.jp" target="_blank" rel="noopener noreferrer">Juntendo University, Japan</a><br>
     </td>
     <td align="center" valign="top" width="33%">
       <img height="150" src="headshots/Ayushi_Sahay.jpg" alt="Ayushi Sahay"><br>
@@ -158,7 +158,7 @@
     <td align="center" valign="top" width="33%">
       <img height="150" src="headshots/Yuri_Tolkach.jpg" alt="Yuri Tolkach"><br>
       <b>Yuri Tolkach</b><br>
-      <a href="https://www.uk-koeln.de/en/" target="_blank" rel="noopener noreferrer">University Clinic of Cologne, Germany</a><br>
+      <a href="https://www.uk-koeln.de" target="_blank" rel="noopener noreferrer">University Clinic of Cologne, Germany</a><br>
     </td>
     <td align="center" valign="top" width="33%">
       <img height="150" src="headshots/Zhengyang_Xu.jpg" alt="Zhengyang Xu"><br>
