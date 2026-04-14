@@ -59,3 +59,7 @@ The dataset is divided into three splits: Training, Test 1, and Test 2.
 | Test Phase 2 | 70 |
 
 The exact number of cases is subject to change during the challenge.
+
+## Data license
+
+The dataset is released under the **CC-BY-NC-SA** license (Creative Commons Attribution-NonCommercial-ShareAlike).
