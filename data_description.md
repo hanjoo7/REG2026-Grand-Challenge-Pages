@@ -14,7 +14,7 @@ The REG² challenge dataset consists of whole slide images (WSIs) and chain-of-t
 |------------|------------------|
 | ![Paired WSI example](images/paired-wsi.jpeg) | ![Chain-of-thought example](images/chain-of-thought.jpeg) |
 
-**Fig 1. Dataset example**
+**Figure 1. Dataset example**
 
 
 WSIs are provided as TIFF files and have been preprocessed to anonymize patient information and retain only 20x magnification images. The WSIs were sourced from institutions in Korea, Türkiye, Japan, India, and Germany. The original scanners used by each institution are listed below.
