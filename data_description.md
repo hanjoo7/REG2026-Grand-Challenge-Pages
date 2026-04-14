@@ -25,7 +25,7 @@ WSIs are provided as TIFF files and have been preprocessed to anonymize patient 
 | Memorial Health Group | Aperio |
 | All india institute of medical sciences (AIIMS) | Hamamatsu NanoZoomer |
 | University Hospital Cologne | Aperio |
-| TUM Hospital | ??? |
+| TUM Hospital | Leica GT450DX |
 
 Pathology reports are structured texts derived from actual pathological diagnostic records. Each report includes fields such as organ, procedure, histologic type, and histologic grade. Reports are standardized according to the College of American Pathologists (CAP) protocol, and diagnoses follow the histologic type and subtype nomenclature defined by the WHO Classification of Tumours.
 
