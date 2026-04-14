@@ -8,14 +8,14 @@ Draft pages you can open here:
 
 - [Challenge overview](challenge_overview.md) — Important dates, notices, challenge motivation, and high-level participation rules.
 - [Task description](task_description.md) — What participants must produce from WSIs (report and reasoning) and challenge objectives.
+- [Data description](data_description.md) — Dataset modalities (WSIs, reports, CoT), formats, cohort scope, and splits; provisional counts where not yet final.
 - [Organizers](organizers.md) — Organizing team and affiliations.
 - [References](references.md) — Related publications and models/resources.
 
 ## Planned challenge-site pages (not built yet)
 
-**Future pages.** The sections below are **planned** dedicated pages for the official challenge site; they are not draft files in this repo yet—only an index for what will be built there.
+**Future pages.** The sections below are **planned** dedicated pages for the official challenge site; they are not draft files in this repo yet—only an index for what will be built there. The official site may later expand or restyle content beyond these drafts (for example, the [data description](data_description.md) draft).
 
-- **Data Description** — What the released dataset contains (WSIs, format, cohort scope) and how it supports pathology report generation plus explicit diagnostic reasoning.
 - **Submission & Evaluation** — How to submit runs, metrics and leaderboard rules, containers or code expectations, and the evaluation protocol.
 - **Prizes** — Awards, eligibility, and how top teams are recognized (e.g. announcement at MICCAI 2026).
 - **Train Data Release** — When and how the training split is released, how to access it, and licensing or usage terms.
