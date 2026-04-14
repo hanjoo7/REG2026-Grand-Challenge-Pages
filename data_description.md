@@ -13,6 +13,7 @@ The REG² challenge dataset consists of whole slide images (WSIs) and chain-of-t
 | Paired WSI | Chain-of-Thought |
 |------------|------------------|
 | ![Paired WSI example](images/paired-wsi.jpeg) | ![Chain-of-thought example](images/chain-of-thought.jpeg) |
+
 **Fig 1. Dataset example**
 
 
