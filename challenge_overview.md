@@ -4,19 +4,20 @@
 
 ## Important dates
 
-**🕐 Timezone:** Korea Standard Time (**KST**). **Phase closes** are end-of-day (**23:59 KST**) on the listed date unless stated otherwise. **Opens** and **release** times may be posted separately.
+**🕐 Timezone:** Times are given in **Korea Standard Time (KST)** and **Coordinated Universal Time (UTC)** for the same instant. **KST = UTC+9** year-round.
 
-| Milestone | 📅 Date (2026) |
-|-----------|----------------|
-| 📝 Registration opens | 15 April |
-| 📦 Training dataset release | 11 May |
-| 🔧 Debug phase 1 opens | 11 May |
-| 🔧 Debug phase 1 closes | 14 June |
-| 🧪 Test phase 1 opens | 15 June |
-| 🧪 Test phase 1 closes | 29 June |
-| 🧪 Test phase 2 opens | 30 June |
-| 🧪 Test phase 2 closes | 20 July |
-| 🏆 Top-3 teams announced (MICCAI 2026) | 8 October |
+
+| Milestone | 📅 Date (2026) | ⏰ Time (KST / UTC) |
+|-----------|----------------|---------------------|
+| 📝 Registration opens | 15 April | 18:00 KST / 09:00 UTC |
+| 📦 Training dataset release | 11 May | 18:00 KST / 09:00 UTC |
+| 🔧 Debug phase 1 opens | 11 May | 18:00 KST / 09:00 UTC |
+| 🔧 Debug phase 1 closes | 14 June | 18:00 KST / 09:00 UTC |
+| 🧪 Test phase 1 opens | 15 June | 18:00 KST / 09:00 UTC |
+| 🧪 Test phase 1 closes | 29 June | 18:00 KST / 09:00 UTC |
+| 🧪 Test phase 2 opens | 30 June | 18:00 KST / 09:00 UTC |
+| 🧪 Test phase 2 closes | 20 July | 18:00 KST / 09:00 UTC |
+| 🏆 Top-3 teams announced (MICCAI 2026) | 8 October | TBD (see MICCAI programme) |
 
 **📎 Additional deadlines** (workshop, proceedings, camera-ready) — **TBD** on the official challenge pages.
 

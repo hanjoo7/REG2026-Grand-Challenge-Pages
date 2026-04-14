@@ -188,10 +188,17 @@
 
 ## Sponsorship [TO BE FINALIZED]
 
-The challenge has received support from **Korea University**, from **Korean government R&D** programs, and from **Korea University Medical Colledge** and **Korea University Anam Hospital** R&D funding. We are grateful for these contributions toward organizing the benchmark and serving the community.
+We are grateful for support toward organizing the benchmark and serving the community. Confirmed sources to date:
+
+- **Korea University**
+- **Korean government R&D** programs
+- **Korea University Medical College**
+- **Korea University Anam Hospital** R&D funding
+
+Additional sponsors, grants, or in-kind contributions will be listed here as they are confirmed.
 
 ---
 
 ## Competition support
 
-For questions about participation, rules, timelines, or other support related to the competition, contact [Haasha Bin Atif](mailto:haashakhan@gmail.com).
+For questions about participation, rules, timelines, or other support related to the competition, contact Haasha Bin Atif at [haashakhan@gmail.com](mailto:haashakhan@gmail.com).
