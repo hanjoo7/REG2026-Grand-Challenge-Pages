@@ -25,7 +25,7 @@
       <a href="https://medical.kameda.com/general/en/" target="_blank" rel="noopener noreferrer">Kameda Medical Center, Japan</a><br>
     </td>
     <td align="center" valign="top" width="33%">
-      <img height="150" src="headshots/Female.jpg" alt="Ayako Ura"><br>
+      <img height="150" src="headshots/Ayako_Ura.png" alt="Ayako Ura"><br>
       <b>Ayako Ura</b><br>
       <a href="https://en.juntendo.ac.jp" target="_blank" rel="noopener noreferrer">Juntendo University, Japan</a><br>
     </td>
