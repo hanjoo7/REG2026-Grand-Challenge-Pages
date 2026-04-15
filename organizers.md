@@ -59,17 +59,22 @@
       <a href="https://www.tum.de" target="_blank" rel="noopener noreferrer">Technical University of Munich, Germany</a><br>
     </td>
     <td align="center" valign="top" width="33%">
+      <img height="150" src="headshots/Hanjoo_Lee.jpeg" alt="Hanjoo Lee"><br>
+      <b>Hanjoo Lee</b><br>
+      <a href="https://www.korea.ac.kr" target="_blank" rel="noopener noreferrer">Korea University, Korea</a><br>
+    </td>
+    <td align="center" valign="top" width="33%">
       <img height="150" src="headshots/Heeseung_Sohn.jpeg" alt="Heeseung Sohn"><br>
       <b>Heeseung Sohn</b><br>
       <a href="https://www.cmcseoul.or.kr" target="_blank" rel="noopener noreferrer">The Catholic University of Korea Seoul St. Mary's Hospital</a><br>
     </td>
+  </tr>
+  <tr>
     <td align="center" valign="top" width="33%">
       <img height="150" src="headshots/Ilknur_Turkmen.jpg" alt="İlknur Türkmen"><br>
       <b>İlknur Türkmen</b><br>
       <a href="https://www.memorial.com.tr/en" target="_blank" rel="noopener noreferrer">Memorial Healthcare Group Istanbul, Turkey</a><br>
     </td>
-  </tr>
-  <tr>
     <td align="center" valign="top" width="33%">
       <img height="150" src="headshots/Janghwan_Choi.jpg" alt="Jang-Hwan Choi"><br>
       <b>Jang-Hwan Choi</b><br>
@@ -80,13 +85,13 @@
       <b>Jijgee Munkhdelger</b><br>
       <a href="https://medical.kameda.com/general/en/" target="_blank" rel="noopener noreferrer">Kameda Medical Center, Japan</a><br>
     </td>
+  </tr>
+  <tr>
     <td align="center" valign="top" width="33%">
       <img height="150" src="headshots/Jingsong_Liu.jpg" alt="Jingsong Liu"><br>
       <b>Jingsong Liu</b><br>
       <a href="https://www.tum.de" target="_blank" rel="noopener noreferrer">Technical University of Munich, Germany</a><br>
     </td>
-  </tr>
-  <tr>
     <td align="center" valign="top" width="33%">
       <img height="150" src="headshots/Junya_Fukuoka.jpg" alt="Junya Fukuoka"><br>
       <b>Junya Fukuoka</b><br>
@@ -97,13 +102,13 @@
       <b>Maher Sughayer</b><br>
       <a href="https://www.khcc.jo" target="_blank" rel="noopener noreferrer">King Hussein Cancer Center, Amman, Jordan</a><br>
     </td>
+  </tr>
+  <tr>
     <td align="center" valign="top" width="33%">
       <img height="150" src="headshots/Muhammad_Aamir_Gulzar.jpg" alt="Muhammad Aamir Gulzar"><br>
       <b>Muhammad Aamir Gulzar</b><br>
       <a href="https://www.nu.edu.pk" target="_blank" rel="noopener noreferrer">National University of Computer and Emerging Sciences, Pakistan</a><br>
     </td>
-  </tr>
-  <tr>
     <td align="center" valign="top" width="33%">
       <img height="150" src="headshots/Nadieh_Khalili.png" alt="Nadieh Khalili"><br>
       <b>Nadieh Khalili</b><br>
@@ -114,13 +119,13 @@
       <b>Norman Zerbe</b><br>
       <a href="https://www.charite.de" target="_blank" rel="noopener noreferrer">Charité - Universitätsmedizin Berlin, Germany</a><br>
     </td>
+  </tr>
+  <tr>
     <td align="center" valign="top" width="33%">
       <img height="150" src="headshots/Oskar_Thaeter.jpg" alt="Oskar Thaeter"><br>
       <b>Oskar Thaeter</b><br>
       <a href="https://www.tum.de" target="_blank" rel="noopener noreferrer">Technical University of Munich, Germany</a><br>
     </td>
-  </tr>
-  <tr>
     <td align="center" valign="top" width="33%">
       <img height="150" src="headshots/Rajiv_Kumar_Kaushal.jpg" alt="Rajiv Kumar Kaushal"><br>
       <b>Rajiv Kumar Kaushal</b><br>
@@ -131,13 +136,13 @@
       <b>Rajni Yadav</b><br>
       <a href="https://www.aiims.edu" target="_blank" rel="noopener noreferrer">All India Institute Of Medical Sciences Delhi, India</a><br>
     </td>
+  </tr>
+  <tr>
     <td align="center" valign="top" width="33%">
       <img height="150" src="headshots/Reza_NasiriGerdeh.jpeg" alt="Reza NasiriGerdeh"><br>
       <b>Reza NasiriGerdeh</b><br>
       <a href="https://www.tum.de" target="_blank" rel="noopener noreferrer">Technical University of Munich, Germany</a><br>
     </td>
-  </tr>
-  <tr>
     <td align="center" valign="top" width="33%">
       <img height="150" src="headshots/Serdar_Balci.jpg" alt="Serdar Balci"><br>
       <b>Serdar Balci</b><br>
@@ -148,13 +153,13 @@
       <b>Spyridon Bakas</b><br>
       <a href="https://medicine.iu.edu" target="_blank" rel="noopener noreferrer">Indiana University School of Medicine, IN, United States</a><br>
     </td>
+  </tr>
+  <tr>
     <td align="center" valign="top" width="33%">
       <img height="150" src="headshots/Sulen_Sarioglu.jpg" alt="Sulen Sarioglu"><br>
       <b>Sulen Sarioglu</b><br>
       <a href="https://www.memorial.com.tr/en" target="_blank" rel="noopener noreferrer">Memorial Healthcare Group Istanbul, Turkey</a><br>
     </td>
-  </tr>
-  <tr>
     <td align="center" valign="top" width="33%">
       <img height="150" src="headshots/Yuri_Tolkach.jpg" alt="Yuri Tolkach"><br>
       <b>Yuri Tolkach</b><br>
@@ -165,13 +170,13 @@
       <b>Zhengyang Xu</b><br>
       <a href="https://www.tum.de" target="_blank" rel="noopener noreferrer">Technical University of Munich, Germany</a><br>
     </td>
+  </tr>
+  <tr>
     <td align="center" valign="top" width="33%">
       <img height="150" src="headshots/Peter_Schueffler.jpg" alt="Peter Schüffler"><br>
       <b>Peter Schüffler</b><br>
       <a href="https://www.tum.de" target="_blank" rel="noopener noreferrer">Technical University of Munich, Germany</a><br>
     </td>
-  </tr>
-  <tr>
     <td align="center" valign="top" width="33%">
       <img height="150" src="headshots/Mohsin_Bilal.jpg" alt="Mohsin Bilal"><br>
       <b>Mohsin Bilal</b><br>
@@ -182,7 +187,6 @@
       <b>Sangjeong Ahn</b><br>
       <a href="https://www.korea.ac.kr" target="_blank" rel="noopener noreferrer">Korea University, Korea</a><br>
     </td>
-    <td align="center" valign="top" width="33%"></td>
   </tr>
 </table>
 
